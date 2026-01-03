@@ -1,0 +1,73 @@
+[debug] [2026-01-03T23:05:18.542Z] ----------------------------------------------------------------------
+[debug] [2026-01-03T23:05:18.545Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\User\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2026-01-03T23:05:18.545Z] CLI Version:   15.1.0
+[debug] [2026-01-03T23:05:18.545Z] Platform:      win32
+[debug] [2026-01-03T23:05:18.545Z] Node Version:  v20.14.0
+[debug] [2026-01-03T23:05:18.545Z] Time:          Sun Jan 04 2026 07:05:18 GMT+0800 (Singapore Standard Time)
+[debug] [2026-01-03T23:05:18.546Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\User\Downloads\NZ Culture Rise\content
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2026-01-03T23:05:37.299Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-03T23:05:37.300Z] > authorizing via signed-in user (kingandaya20@gmail.com)
+[debug] [2026-01-03T23:06:18.777Z] Checked if tokens are valid: false, expires at: 1726048450177
+[debug] [2026-01-03T23:06:18.777Z] Checked if tokens are valid: false, expires at: 1726048450177
+[debug] [2026-01-03T23:06:18.778Z] > refreshing access token with scopes: []
+[debug] [2026-01-03T23:06:18.785Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-03T23:06:18.785Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T23:06:19.080Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-01-03T23:06:19.081Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T23:06:19.083Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2026-01-03T23:06:19.083Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"nz-culture-project"}
+[debug] [2026-01-03T23:06:19.292Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 401
+[debug] [2026-01-03T23:06:19.293Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"error":{"code":401,"message":"Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.","status":"UNAUTHENTICATED"}}
+[debug] [2026-01-03T23:06:19.294Z] Got a 401 Unauthenticated error for a call that required authentication. Refreshing tokens.
+[debug] [2026-01-03T23:06:19.294Z] Checked if tokens are valid: false, expires at: 1726048450177
+[debug] [2026-01-03T23:06:19.294Z] Checked if tokens are valid: false, expires at: 1726048450177
+[debug] [2026-01-03T23:06:19.295Z] > refreshing access token with scopes: []
+[debug] [2026-01-03T23:06:19.296Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-03T23:06:19.297Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T23:06:19.400Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-01-03T23:06:19.401Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T23:06:19.403Z] Couldn't check if project ID nz-culture-project is available. Original error: FirebaseError: Failed to check if project ID is available. See firebase-debug.log for more info.
+[debug] [2026-01-03T23:06:23.411Z] Checked if tokens are valid: false, expires at: 1726048450177
+[debug] [2026-01-03T23:06:23.412Z] Checked if tokens are valid: false, expires at: 1726048450177
+[debug] [2026-01-03T23:06:23.412Z] > refreshing access token with scopes: []
+[debug] [2026-01-03T23:06:23.413Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-03T23:06:23.413Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T23:06:23.512Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-01-03T23:06:23.512Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T23:06:23.513Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2026-01-03T23:06:23.513Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"nz-culture-project","name":"nz-culture-project"}
+[debug] [2026-01-03T23:06:24.535Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 401
+[debug] [2026-01-03T23:06:24.535Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"error":{"code":401,"message":"Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.","status":"UNAUTHENTICATED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"ACCESS_TOKEN_TYPE_UNSUPPORTED","metadata":{"service":"cloudresourcemanager.googleapis.com","method":"google.cloudresourcemanager.v1.Projects.CreateProject"}}]}}
+[debug] [2026-01-03T23:06:24.535Z] Got a 401 Unauthenticated error for a call that required authentication. Refreshing tokens.
+[debug] [2026-01-03T23:06:24.535Z] Checked if tokens are valid: false, expires at: 1726048450177
+[debug] [2026-01-03T23:06:24.535Z] Checked if tokens are valid: false, expires at: 1726048450177
+[debug] [2026-01-03T23:06:24.535Z] > refreshing access token with scopes: []
+[debug] [2026-01-03T23:06:24.535Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-03T23:06:24.535Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T23:06:24.626Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 400
+[debug] [2026-01-03T23:06:24.627Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-03T23:06:24.793Z] FirebaseError: Request to https://cloudresourcemanager.googleapis.com/v1/projects had HTTP Error: 401, Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project.
+    at responseToError (C:\Users\User\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\User\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:322:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+[error] 
+[error] Error: Failed to create project. See firebase-debug.log for more info.
